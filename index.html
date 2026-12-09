@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA - Modern Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <p>Free shipping on orders over ₹8,300</p>
+    <button aria-label="Close announcement">&times;</button>
+  </div>
+
+  <header class="header">
+    <a class="brand" href="#" aria-label="NOVA home">NOVA<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#new">New</a>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+      </button>
+      <button class="icon-button" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 21c.7-4.1 3.2-6.2 7.5-6.2s6.8 2.1 7.5 6.2"></path></svg>
+      </button>
+      <button class="icon-button cart-button" aria-label="Shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="new">
+      <div class="hero-content">
+        <p class="eyebrow">Spring / Summer 2026</p>
+        <h1>Objects for<br><em>everyday life.</em></h1>
+        <p class="hero-copy">Considered essentials designed with purpose, made to move with you.</p>
+        <a class="primary-button" href="#shop">Shop collection <span>&rarr;</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="hero-tag">
+          <span>01</span>
+          <p>The New Carryall<br><strong>₹12,284</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="collections">
+      <a class="category-card" href="#shop">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85" alt="Red modern sneaker">
+        <div><p>01</p><h2>Footwear</h2><span>Explore &rarr;</span></div>
+      </a>
+      <a class="category-card" href="#shop">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85" alt="Black everyday backpack">
+        <div><p>02</p><h2>Bags</h2><span>Explore &rarr;</span></div>
+      </a>
+      <a class="category-card" href="#shop">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Minimal white t-shirt">
+        <div><p>03</p><h2>Apparel</h2><span>Explore &rarr;</span></div>
+      </a>
+    </section>
+
+    <section class="products" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Our selection</p>
+          <h2>Trending now</h2>
+        </div>
+        <div class="filter-tabs" aria-label="Product filters">
+          <button class="active" data-filter="all">All</button>
+          <button data-filter="bags">Bags</button>
+          <button data-filter="footwear">Footwear</button>
+          <button data-filter="apparel">Apparel</button>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="bags">
+          <div class="product-image">
+            <span class="badge">New</span>
+            <button class="wishlist" aria-label="Add Day Tote to wishlist">&hearts;</button>
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=85" alt="Day Tote bag">
+            <button class="quick-add" data-name="Day Tote">Quick add</button>
+          </div>
+          <div class="product-info"><div><h3>Day Tote</h3><p>Black / Recycled nylon</p></div><strong>₹9,794</strong></div>
+        </article>
+        <article class="product-card" data-category="footwear">
+          <div class="product-image">
+            <button class="wishlist" aria-label="Add Studio Runner to wishlist">&hearts;</button>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=85" alt="Studio Runner sneaker">
+            <button class="quick-add" data-name="Studio Runner">Quick add</button>
+          </div>
+          <div class="product-info"><div><h3>Studio Runner</h3><p>Scarlet / Leather</p></div><strong>₹13,695</strong></div>
+        </article>
+        <article class="product-card" data-category="apparel">
+          <div class="product-image">
+            <span class="badge">Best seller</span>
+            <button class="wishlist" aria-label="Add Essential Tee to wishlist">&hearts;</button>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=85" alt="Essential white tee">
+            <button class="quick-add" data-name="Essential Tee">Quick add</button>
+          </div>
+          <div class="product-info"><div><h3>Essential Tee</h3><p>Chalk / Organic cotton</p></div><strong>₹3,984</strong></div>
+        </article>
+        <article class="product-card" data-category="footwear">
+          <div class="product-image">
+            <button class="wishlist" aria-label="Add Forma Sandal to wishlist">&hearts;</button>
+            <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=800&q=85" alt="Minimal black sandal">
+            <button class="quick-add" data-name="Forma Sandal">Quick add</button>
+          </div>
+          <div class="product-info"><div><h3>Forma Sandal</h3><p>Graphite / Recycled rubber</p></div><strong>₹7,636</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="about">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=85" alt="Curated modern retail store">
+      </div>
+      <div class="story-content">
+        <p class="eyebrow">Made with intention</p>
+        <h2>Fewer things.<br><em>Better things.</em></h2>
+        <p>We believe in products that earn their place in your life. Thoughtful materials, honest construction, and timeless form.</p>
+        <a href="#">Our philosophy <span>&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#">NOVA<span>.</span></a>
+    <p>&copy; 2026 NOVA Studio</p>
+    <div><a href="#">Instagram</a><a href="#">Pinterest</a></div>
+  </footer>
+
+  <div class="search-panel" aria-hidden="true">
+    <button class="search-close" aria-label="Close search">&times;</button>
+    <label for="search-input">What are you looking for?</label>
+    <div class="search-field"><input id="search-input" type="search" placeholder="Search products"><button>Search</button></div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
